@@ -1,0 +1,97 @@
+.App {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+header {
+  flex-shrink: 0;
+  text-align: center;
+}
+
+main {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  margin: 0 auto;
+  width: 80%;
+}
+main::-webkit-scrollbar {
+  display: none; 
+}
+
+.filter,
+.question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category {
+  background: #0f1d24;
+  color: #cceeff;
+  padding: 3px;
+  border-radius: 5px;
+  text-align: center;
+}
+body.dark .category {
+  background: #cceeff;
+  color: #0f1d24;
+}
+
+input {
+  width: 30%;
+  padding: 10px;
+  border-radius: 5px;
+  outline-color: #0f1d24;
+  border: none;
+}
+body.dark input {
+  outline-color: #cceeff;
+}
+
+footer {
+  text-align: center;
+  flex-shrink: 0;
+}
+
+button {
+  cursor: pointer;
+  outline: none;
+  border: 1px solid #0f1d24;
+  background-color: #cceeff;
+  color: #0f1d24;
+  border-radius: 5px;
+  padding: 10px;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+button:hover {
+  background-color: #0f1d24;
+  color: #cceeff;
+}
+body.dark button {
+  border: 1px solid #cceeff;
+  background-color: #0f1d24;
+  color: #cceeff;
+}
+body.dark button:hover {
+  background-color: #cceeff;
+  color: #0f1d24;
+}
+.btn,
+body.dark .btn {
+  border: none;
+  background: none;
+  font-size: large;
+}
+.btn:hover {
+  background: none;
+  color: #0f1d24;
+}
+body.dark .btn:hover {
+  background: none;
+  color: #cceeff;
+}

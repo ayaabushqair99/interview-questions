@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  color: #0f1d24;
+  background-color: #cceeff;
+}
+
+body.dark {
+  color: #cceeff;
+  background-color: #0f1d24;
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
