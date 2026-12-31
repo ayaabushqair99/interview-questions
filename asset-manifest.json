@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/interview-questions/static/css/main.30e9647d.css",
+    "main.js": "/interview-questions/static/js/main.adc759fe.js",
+    "index.html": "/interview-questions/index.html",
+    "main.30e9647d.css.map": "/interview-questions/static/css/main.30e9647d.css.map",
+    "main.adc759fe.js.map": "/interview-questions/static/js/main.adc759fe.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.30e9647d.css",
+    "static/js/main.adc759fe.js"
+  ]
+}
